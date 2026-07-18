@@ -55,7 +55,7 @@ def main():
         "./differences/difference_000002_000004.png",
         "./differences-clean/difference_000002_000004-clean-08.png",
         window_size=7,
-        min_density=0.8,
+        min_density=0.9,
     )
 
 
