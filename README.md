@@ -8,7 +8,7 @@ This project is intended for educational and research purposes only. Do not use 
 ## Installation
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/duinzand/NeoCaptchaSolver
 ```
 ```bash
 cd NeoCaptchaSolver
@@ -20,7 +20,7 @@ cd NeoCaptchaSolver
 wget https://github.com/gbif/analytics/blob/a1cb1387c40ed4d7e099cb4d0f9fc7e6adcc85ce/fonts/Arial%20Bold.ttf -O arialbd.ttf
 ```
 ### 3. Install Python virtual environment support
-- If python3.10-venv is not installed:
+- If `python3.10-venv` is not installed:
 ```bash
 sudo apt install python3.10-venv
 ```
