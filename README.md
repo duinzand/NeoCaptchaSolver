@@ -16,9 +16,9 @@ cd NeoCaptchaSolver
 
 ### 2. Download Arial Bold font
 - Download Arial Bold font, from [the gbif/analytics repository](https://github.com/gbif/analytics/blob/master/fonts/Arial%20Bold.ttf).
-```bash
-wget https://github.com/gbif/analytics/blob/a1cb1387c40ed4d7e099cb4d0f9fc7e6adcc85ce/fonts/Arial%20Bold.ttf -O arialbd.ttf
-```
+- Or you're running Windows copy it from: `C:\Windows\Fonts\arialbd.ttf`
+- Rename it to `arialbd.ttf`
+
 ### 3. Install Python virtual environment support
 - If `python3.10-venv` is not installed:
 ```bash
