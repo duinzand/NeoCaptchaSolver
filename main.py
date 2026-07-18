@@ -7,6 +7,7 @@ from extractLetters import extract_letters
 from generateTemplates import ensure_letter_templates
 from recognizeLetters import recognize_all_letters
 from drawBoxes import draw_letter_boxes
+from createDirectories import create_directories
 
 
 def main():
@@ -24,6 +25,8 @@ def main():
 
     input_video = args.input
 
+    # Create required directories
+    create_directories()
 
     # 1. Extract frames
     amount = extract_frames(
