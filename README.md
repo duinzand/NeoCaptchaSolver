@@ -46,7 +46,7 @@ pip install -r ./requirements.txt
 - Download the video from [NeoCaptcha](https://neocaptcha.com/).
 
 ### Single frame analysis
-- For the Letters and their positions in the 5th frame (takes 0m0,509s):
+- For the Letters and their positions in the 5th frame:
 ```bash
 python3 ./main.py captcha.mp4
 ``` 
@@ -70,7 +70,12 @@ sys	0m1,468s
 - Or for a full video (doesn't work great yet):
 ```bash
 python3 ./fullvid.py captcha.mp4
-``` 
+```
+- This generates an annotated video showing the detected letters and their positions.
+
+## Performance
+Processing only a few frames is extremely fast (typically about half a second).
+While the project can process an entire video, this takes significantly longer and is probably unnecessary for solving the captcha. In practice, comparing just two times a moment in the animation is sufficient, after which an automation tool or bot can simply click the corresponding locations.
 
 ## Limitations
 Current limitations:
@@ -78,3 +83,9 @@ Current limitations:
 - The system depends on the exact font and rendering style.
 - Letter recognition is template-based and may fail with different fonts.
 - Full video processing is still experimental.
+
+The algorithm has difficulty when two letters overlap and temporarily become a single connected component.
+In that situation:
+- The individual letters may not be recognized correctly.
+- Their bounding boxes may merge into a single region.
+Interestingly, this appears to be a limitation of the captcha itself as well. When two letters overlap, clicking the shared region is still accepted by the captcha, as it resolves the letters in alphabetical order. Because of this, overlapping letters are not currently a major practical issue for solving the challenge.
