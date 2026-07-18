@@ -98,7 +98,7 @@ def main():
             difference_path,
             clean_path,
             window_size=7,
-            min_density=0.8
+            min_density=0.9
         )
 
 
