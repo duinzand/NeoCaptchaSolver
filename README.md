@@ -50,10 +50,25 @@ pip install -r ./requirements.txt
 ```bash
 python3 ./main.py captcha.mp4
 ``` 
+- Example:
+```bash
+time python3 ./main.py captcha2.mp4
+5 frames extracted.
+Image saved as ./differences/difference_000002_000004.png
+[(np.int32(59), np.int32(28), np.int32(51), np.int32(73)), (np.int32(186), np.int32(53), np.int32(51), np.int32(69))]
+Templates found. Generation skipped.
+Recognized letters:
+['Z', 'E']
+
+real	0m0,487s
+user	0m2,423s
+sys	0m1,468s
+```
+
 
 ### Full video processing
 - Or for a full video (doesn't work great yet):
-```
+```bash
 python3 ./fullvid.py captcha.mp4
 ``` 
 
